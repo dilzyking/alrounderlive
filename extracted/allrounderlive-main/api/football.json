@@ -1,0 +1,86 @@
+[
+  {
+    "id": 3310,
+    "title": "Coventry City vs Chelsea",
+    "slug": "Coventry-City-vs-Chelsea",
+    "cat": "Football",
+    "status": "upcoming",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Coventry City",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/11/image",
+      "teamB": "Chelsea",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/38/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "startTimeIST": "2026-12-27 19:30:00 IST",
+      "endTimeIST": "2026-12-27 21:50:00 IST",
+      "startTimeUTC": "2026/12/27 14:00:00 +0000",
+      "endTimeUTC": "2026/12/27 16:20:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 3313,
+    "title": "Al-Nassr vs Al Wasl",
+    "slug": "Al-Nassr-vs-Al-Wasl",
+    "cat": "Football",
+    "status": "upcoming",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Al-Nassr",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/23400/image",
+      "teamB": "Al Wasl",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/47674/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
+      "startTimeIST": "2026-12-27 21:30:00 IST",
+      "endTimeIST": "2026-12-27 23:50:00 IST",
+      "startTimeUTC": "2026/12/27 16:00:00 +0000",
+      "endTimeUTC": "2026/12/27 18:20:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 3311,
+    "title": "Manchester United vs Nottingham Forest",
+    "slug": "Manchester-United-vs-Nottingham-Forest",
+    "cat": "Football",
+    "status": "upcoming",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Manchester United",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/35/image",
+      "teamB": "Nottingham Forest",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/14/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "startTimeIST": "2026-12-27 22:00:00 IST",
+      "endTimeIST": "2026-12-28 00:20:00 IST",
+      "startTimeUTC": "2026/12/27 16:30:00 +0000",
+      "endTimeUTC": "2026/12/27 18:50:00 +0000"
+    },
+    "dashStreams": []
+  },
+  {
+    "id": 3312,
+    "title": "Crystal Palace vs Arsenal",
+    "slug": "Crystal-Palace-vs-Arsenal",
+    "cat": "Football",
+    "status": "upcoming",
+    "event": {
+      "name": "Football",
+      "category": "Football",
+      "teamA": "Crystal Palace",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/7/image",
+      "teamB": "Arsenal",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/42/image",
+      "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "startTimeIST": "2026-12-28 00:30:00 IST",
+      "endTimeIST": "2026-12-28 02:50:00 IST",
+      "startTimeUTC": "2026/12/27 19:00:00 +0000",
+      "endTimeUTC": "2026/12/27 21:20:00 +0000"
+    },
+    "dashStreams": []
+  }
+]
